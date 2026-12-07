@@ -232,8 +232,8 @@ LIMIT 1;
 -- ============================================================================
 SELECT
     posts.titulo,
-    posts.contenido,
-    comentarios.contenido,
+    posts.contenido AS contenido_post,
+    comentarios.contenido AS contenido_comentario,
     usuarios.email
 FROM posts
 INNER JOIN comentarios
