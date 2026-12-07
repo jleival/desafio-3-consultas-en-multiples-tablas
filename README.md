@@ -96,7 +96,7 @@ desafio-3-consultas-en-multiples-tablas/
    ```
 2. En el panel izquierdo (**Object Explorer**), haz clic derecho sobre **Databases** → **Refresh**.
 3. Haz clic derecho sobre **`desafio3_jorge_leiva_111`** → **Query Tool**.
-4. Abre el archivo `desafio3_jorge_leiva_111.sql` en esa pestaña y ejecuta el script desde `CREATE TABLE usuarios` hacia abajo *(la línea `-- \c desafio3_jorge_leiva_111;` viene comentada justamente para facilitar su ejecución en pgAdmin 4)*.
+4. Abre el archivo `desafio3_jorge_leiva_111.sql` en esa pestaña y ejecuta el script desde `CREATE TABLE usuarios` hacia abajo *(omitiendo `CREATE DATABASE` y `\c`, ya que `\c` es un comando exclusivo de `psql`)*.
 
 ### Opción 2: Usando la terminal (`psql`)
 
@@ -105,7 +105,7 @@ desafio-3-consultas-en-multiples-tablas/
    git clone https://github.com/jleival/desafio-3-consultas-en-multiples-tablas.git
    cd desafio-3-consultas-en-multiples-tablas
    ```
-2. Descomenta la línea `\c desafio3_jorge_leiva_111;` en `desafio3_jorge_leiva_111.sql` y ejecuta:
+2. Ejecuta el script completo directamente con `psql`:
    ```bash
    psql -U postgres -f desafio3_jorge_leiva_111.sql
    ```

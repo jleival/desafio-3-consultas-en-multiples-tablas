@@ -13,10 +13,10 @@
 -- Creación de la base de datos: desafio3_tuNombre_tuApellido_3digitos
 CREATE DATABASE desafio3_jorge_leiva_111;
 
--- En terminal psql, descomenta la siguiente línea para conectarte:
--- \c desafio3_jorge_leiva_111;
--- En pgAdmin 4, déjala comentada: crea la base, haz Refresh en Databases,
--- abre Query Tool sobre desafio3_jorge_leiva_111 y ejecuta desde aquí abajo.
+-- Conexión a la base de datos creada (en terminal psql).
+-- En pgAdmin 4: ejecuta primero CREATE DATABASE, haz Refresh en Databases,
+-- abre Query Tool sobre desafio3_jorge_leiva_111 y ejecuta desde CREATE TABLE usuarios.
+\c desafio3_jorge_leiva_111;
 
 -- Tabla usuarios: id SERIAL (sin PRIMARY KEY, igual que en la presentación)
 -- y rol VARCHAR libre, sin restricciones.
